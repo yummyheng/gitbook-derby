@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Tue Dec 16 14:05:54 CST 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.14.2.0 - (1828579): instance a816c00e-019b-25c3-e70c-00000116c6a0 
+on database directory /Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/gitbook-derby.db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@42110406 
+Loaded from file:/Users/hengzai/.m2/repository/org/apache/derby/derby/10.14.2.0/derby-10.14.2.0.jar
+java.vendor=Eclipse Adoptium
+java.runtime.version=17.0.15+6
+user.dir=/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend
+os.name=Mac OS X
+os.arch=aarch64
+os.version=15.6.1
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''

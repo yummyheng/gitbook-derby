@@ -1,0 +1,50 @@
+# Spring Boot配置文件
+spring:
+  application:
+    name: gitbook-backend
+  # 数据源配置
+  datasource:
+    url: jdbc:derby:/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/gitbook-derby.db;create=true
+    username: app
+    password: app
+    driver-class-name: org.apache.derby.jdbc.EmbeddedDriver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+      pool-name: GitBookHikariPool
+  # 禁用Spring Boot自动数据库初始化，使用自定义的DatabaseInitializer
+  sql:
+    init:
+      enabled: false
+
+# MyBatis Plus配置
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true
+    auto-mapping-behavior: FULL
+    auto-result-map: true
+    log-prefix: [MyBatis SQL] 
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.example.gitbook.entity
+  global-config:
+    db-config:
+      id-type: ASSIGN_UUID
+      db-type: DERBY
+
+# PageHelper配置
+pagehelper:
+  helper-dialect: derby
+  reasonable: true
+  support-methods-arguments: true
+  params: count=countSql
+  row-bounds-with-count: true
+
+# 服务器配置
+server:
+  port: 8085
+  servlet:
+    context-path: /

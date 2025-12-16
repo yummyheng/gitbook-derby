@@ -1,0 +1,74 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.example:gitbook-backend >---------------------
+[INFO] Building gitbook-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:2.7.18:run (default-cli) > test-compile @ gitbook-backend >>>
+[INFO] 
+[INFO] --- build-helper:3.3.0:add-source (add-source) @ gitbook-backend ---
+[INFO] Source directory: /Users/hengzai/javaAIProject/debugProject/gitbook/backend/target/generated-sources/annotations added.
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ gitbook-backend ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ gitbook-backend ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 11 source files to /Users/hengzai/javaAIProject/debugProject/gitbook/backend/target/classes
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ gitbook-backend ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /Users/hengzai/javaAIProject/debugProject/gitbook/backend/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ gitbook-backend ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:2.7.18:run (default-cli) < test-compile @ gitbook-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:2.7.18:run (default-cli) @ gitbook-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2025-12-08 16:16:52.497  INFO 70067 --- [           main] com.example.gitbook.GitBookApplication   : Starting GitBookApplication using Java 17.0.15 on hengzaideMacBook-Air.local with PID 70067 (/Users/hengzai/javaAIProject/debugProject/gitbook/backend/target/classes started by hengzai in /Users/hengzai/javaAIProject/debugProject/gitbook/backend)
+2025-12-08 16:16:52.498  INFO 70067 --- [           main] com.example.gitbook.GitBookApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-08 16:16:52.781  INFO 70067 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-12-08 16:16:52.784  INFO 70067 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-08 16:16:52.784  INFO 70067 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-12-08 16:16:52.815  INFO 70067 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-08 16:16:52.815  INFO 70067 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 305 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Property 'mapperLocations' was not specified.
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.4.0 
+
+
+,------.                           ,--.  ,--.         ,--.                         
+|  .--. '  ,--,--.  ,---.   ,---.  |  '--'  |  ,---.  |  |  ,---.   ,---.  ,--.--. 
+|  '--' | ' ,-.  | | .-. | | .-. : |  .--.  | | .-. : |  | | .-. | | .-. : |  .--' 
+|  | --'  \ '-'  | ' '-' ' \   --. |  |  |  | \   --. |  | | '-' ' \   --. |  |    
+`--'       `--`--' .`-  /   `----' `--'  `--'  `----' `--' |  |-'   `----' `--'    
+                   `---'                                   `--'                        is intercepting.
+
+2025-12-08 16:16:53.023  INFO 70067 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-12-08 16:16:53.026  INFO 70067 --- [           main] com.example.gitbook.GitBookApplication   : Started GitBookApplication in 0.653 seconds (JVM running for 0.746)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  19.525 s
+[INFO] Finished at: 2025-12-08T16:17:10+08:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,15 @@
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/service/impl/ArticleCategoryServiceImpl.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/mapper/ArticleCategoryMapper.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/GitBookApplication.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/config/DatabaseInitializer.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/entity/ArticleContent.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/controller/ArticleCategoryController.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/service/impl/ArticleContentServiceImpl.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/test/DerbyInsertTest.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/test/CheckTableStructure.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/mapper/ArticleContentMapper.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/dto/ApiResponseDTO.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/service/ArticleCategoryService.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/controller/ArticleContentController.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/service/ArticleContentService.java
+/Users/hengzai/javaAIProject/debugProject/gitbook-derby/backend/src/main/java/com/example/gitbook/entity/ArticleCategory.java
